@@ -1,0 +1,3 @@
+- Clear()
+- Initialize(IEnumerable<T> items)
+- GetItems()

@@ -11,7 +11,7 @@
 - GetLast(T item, IComparer<T> comparer)
 ```
 
-### Methods to Get Node (With Index)
+### About Index
 
 ```
 - GetAt(int index)

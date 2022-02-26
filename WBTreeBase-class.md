@@ -18,14 +18,15 @@ Binary Search:
 - GetLast(Func<T, bool> predicate)
 - RemoveFirst(Func<T, bool> predicate)
 - RemoveLast(Func<T, bool> predicate)
-```
 
-### About Index
-
-```
+By Index:
 - GetAt(int index)
 - RemoveAt(int index)
+```
 
+### Get Index
+
+```
 - GetFirstIndex(Func<T, bool> predicate)
 - GetLastIndex(Func<T, bool> predicate)
 - GetCount(Func<T, bool> startPredicate, Func<T, bool> endPredicate)

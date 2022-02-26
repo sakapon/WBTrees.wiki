@@ -12,12 +12,14 @@ Binary Search:
 - GetLast(Func<T, bool> predicate)
 - GetFirst(T item, IComparer<T> comparer)
 - GetLast(T item, IComparer<T> comparer)
-```
 
-### About Index
-
-```
+By Index:
 - GetAt(int index)
+```
+
+### Get Index
+
+```
 - GetIndex()
 
 Binary Search:

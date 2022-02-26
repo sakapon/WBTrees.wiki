@@ -38,6 +38,7 @@ By Index:
 - Prepend(T item)
 - Add(T item)
 
+Plural:
 - InsertItems(int index, IEnumerable<T> items)
 - PrependItems(IEnumerable<T> items)
 - AddItems(IEnumerable<T> items)

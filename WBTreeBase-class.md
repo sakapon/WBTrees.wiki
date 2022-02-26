@@ -43,6 +43,7 @@ By Index:
 ### Get Index
 
 ```
+Binary Search:
 - GetFirstIndex(Func<T, bool> predicate)
 - GetLastIndex(Func<T, bool> predicate)
 - GetCount(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
@@ -53,5 +54,6 @@ By Index:
 ```
 - Add(T item)
 
+Plural:
 - AddItems(IEnumerable<T> items)
 ```

@@ -29,6 +29,7 @@
 - GetItems()
 - GetItemsDescending()
 
+By Index:
 - GetItems(int startIndex, int endIndex)
 - RemoveItems(int startIndex, int endIndex)
 ```

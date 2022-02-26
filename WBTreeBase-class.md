@@ -28,10 +28,23 @@
 - GetLastIndex(Func<T, bool> predicate)
 ```
 
-### Get Items
+### Get, Remove Items
 
 ```
-- GetItems(), GetItemsDescending()
+- GetItems()
+- GetItemsDescending()
+
+- GetItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
+- GetItemsDescending(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
+- RemoveItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
+
 - GetItems(int startIndex, int endIndex)
 - RemoveItems(int startIndex, int endIndex)
+```
+
+### Add Item(s)
+
+```
+- Add(T item)
+- AddItems(IEnumerable<T> items)
 ```

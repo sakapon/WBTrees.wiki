@@ -16,7 +16,7 @@ By Index:
 - RemoveItems(int startIndex, int endIndex)
 ```
 
-### Get, Remove Node (Without Index)
+### Get, Remove Node
 
 ```
 - GetFirst()

@@ -10,11 +10,12 @@
 ```
 - GetFirst()
 - GetLast()
-- GetFirst(Func<T, bool> predicate)
-- GetLast(Func<T, bool> predicate)
-
 - RemoveFirst()
 - RemoveLast()
+
+Binary Search:
+- GetFirst(Func<T, bool> predicate)
+- GetLast(Func<T, bool> predicate)
 - RemoveFirst(Func<T, bool> predicate)
 - RemoveLast(Func<T, bool> predicate)
 ```
@@ -34,6 +35,7 @@
 - GetItems()
 - GetItemsDescending()
 
+Binary Search:
 - GetItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
 - GetItemsDescending(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
 - RemoveItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)

@@ -28,6 +28,7 @@ Binary Search:
 
 - GetFirstIndex(Func<T, bool> predicate)
 - GetLastIndex(Func<T, bool> predicate)
+- GetCount(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
 ```
 
 ### Get, Remove Items

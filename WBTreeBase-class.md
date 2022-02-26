@@ -5,6 +5,22 @@
 - Initialize(IEnumerable<T> items, bool assertsItems)
 ```
 
+### Get, Remove Items
+
+```
+- GetItems()
+- GetItemsDescending()
+
+Binary Search:
+- GetItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
+- GetItemsDescending(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
+- RemoveItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
+
+By Index:
+- GetItems(int startIndex, int endIndex)
+- RemoveItems(int startIndex, int endIndex)
+```
+
 ### Get, Remove Node
 
 ```
@@ -30,22 +46,6 @@ By Index:
 - GetFirstIndex(Func<T, bool> predicate)
 - GetLastIndex(Func<T, bool> predicate)
 - GetCount(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
-```
-
-### Get, Remove Items
-
-```
-- GetItems()
-- GetItemsDescending()
-
-Binary Search:
-- GetItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
-- GetItemsDescending(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
-- RemoveItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
-
-By Index:
-- GetItems(int startIndex, int endIndex)
-- RemoveItems(int startIndex, int endIndex)
 ```
 
 ### Add Item(s)

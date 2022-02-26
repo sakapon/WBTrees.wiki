@@ -1,4 +1,4 @@
-### Get Node (Without Index)
+### Get Node
 
 ```
 - GetPrevious()

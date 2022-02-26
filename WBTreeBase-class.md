@@ -5,7 +5,7 @@
 - Initialize(IEnumerable<T> items, bool assertsItems)
 ```
 
-### Get, Remove Node (Without Index)
+### Get, Remove Node
 
 ```
 - GetFirst()

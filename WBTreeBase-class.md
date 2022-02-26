@@ -38,6 +38,7 @@
 - GetItemsDescending(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
 - RemoveItems(Func<T, bool> startPredicate, Func<T, bool> endPredicate)
 
+By Index:
 - GetItems(int startIndex, int endIndex)
 - RemoveItems(int startIndex, int endIndex)
 ```
@@ -46,5 +47,6 @@
 
 ```
 - Add(T item)
+
 - AddItems(IEnumerable<T> items)
 ```

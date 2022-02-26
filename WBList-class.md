@@ -23,11 +23,8 @@ By Index:
 - GetLast()
 - RemoveFirst()
 - RemoveLast()
-```
 
-### About Index
-
-```
+By Index:
 - GetAt(int index)
 - RemoveAt(int index)
 

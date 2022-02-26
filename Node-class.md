@@ -3,6 +3,7 @@
 ```
 - GetPrevious()
 - GetNext()
+
 - GetFirst()
 - GetLast()
 - GetFirst(Func<T, bool> predicate)
@@ -16,6 +17,7 @@
 ```
 - GetAt(int index)
 - GetIndex()
+
 - GetFirstIndex(Func<T, bool> predicate)
 - GetLastIndex(Func<T, bool> predicate)
 ```

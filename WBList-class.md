@@ -28,6 +28,7 @@
 ```
 - GetItems()
 - GetItemsDescending()
+
 - GetItems(int startIndex, int endIndex)
 - RemoveItems(int startIndex, int endIndex)
 ```

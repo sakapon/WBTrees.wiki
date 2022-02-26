@@ -5,6 +5,17 @@
 - Initialize(IEnumerable<T> items)
 ```
 
+### Get, Remove Items
+
+```
+- GetItems()
+- GetItemsDescending()
+
+By Index:
+- GetItems(int startIndex, int endIndex)
+- RemoveItems(int startIndex, int endIndex)
+```
+
 ### Get, Remove Node (Without Index)
 
 ```
@@ -21,17 +32,6 @@
 - RemoveAt(int index)
 
 - this[int index]
-```
-
-### Get, Remove Items
-
-```
-- GetItems()
-- GetItemsDescending()
-
-By Index:
-- GetItems(int startIndex, int endIndex)
-- RemoveItems(int startIndex, int endIndex)
 ```
 
 ### Insert Item(s)

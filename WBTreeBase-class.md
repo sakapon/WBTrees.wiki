@@ -24,7 +24,8 @@ Binary Search:
 
 ```
 - GetAt(int index)
-- GetIndex()
+- RemoveAt(int index)
+
 - GetFirstIndex(Func<T, bool> predicate)
 - GetLastIndex(Func<T, bool> predicate)
 ```

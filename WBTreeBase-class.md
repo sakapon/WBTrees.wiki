@@ -5,13 +5,18 @@
 - Initialize(IEnumerable<T> items, bool assertsItems)
 ```
 
-### Get Node (Without Index)
+### Get, Remove Node (Without Index)
 
 ```
 - GetFirst()
 - GetLast()
 - GetFirst(Func<T, bool> predicate)
 - GetLast(Func<T, bool> predicate)
+
+- RemoveFirst()
+- RemoveLast()
+- RemoveFirst(Func<T, bool> predicate)
+- RemoveLast(Func<T, bool> predicate)
 ```
 
 ### About Index

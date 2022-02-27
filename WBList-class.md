@@ -1,11 +1,11 @@
-### Initialization
+### Initialize
 
 ```
 - Clear()
 - Initialize(IEnumerable<T> items)
 ```
 
-### Get, Remove Items
+### Get/Remove Items
 
 ```
 - GetItems()
@@ -16,7 +16,7 @@ By Index:
 - RemoveItems(int startIndex, int endIndex)
 ```
 
-### Get, Remove Node
+### Get/Remove Node
 
 ```
 - GetFirst()

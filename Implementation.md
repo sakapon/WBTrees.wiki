@@ -4,7 +4,7 @@
 
 `GetItemOrDefault, TryGetItem` などをサポートするため、`NodeHelper` クラスにより拡張メソッドを提供する。
 
-## RemoveNode
+## RemoveNode メソッド
 次の実装方法がある：
 - 葉のアイテムと入れ替えて、葉を削除する
   - 簡易的な実装
@@ -15,5 +15,13 @@
 
 後者を採用。
 
-## WBTreeBase.AddOrGetNode
+## WBTreeBase.Initialize メソッド
+`assertsItems` が `true` のとき、
+- ソートする (安定ソート)
+- `IsDistinct` のとき、重複が存在するならば例外を発生させる
+
+`assertsItems` が `false` のとき、
+- 引数で指定されたアイテムからそのまま木を構築する
+
+## WBTreeBase.AddOrGetNode メソッド
 `IsDistinct` かつ指定されたアイテムが既に存在する場合、ノードを追加しない。

@@ -3,11 +3,14 @@ Extends the [WBTreeBase class](WBTreeBase-class).
 ## WBMap class
 
 ```
-- Get(T item)
-- Remove(T item)
+- Get(TKey key)
+- Remove(TKey key)
 
-- GetIndex(T item)
-- Contains(T item)
+- GetIndex(TKey key)
+- ContainsKey(TKey key)
+
+- this[TKey key]
+- SetItems(IEnumerable<KeyValuePair<TKey, TValue>> items)
 ```
 
 ## WBMultiMap class

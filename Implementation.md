@@ -1,7 +1,8 @@
 ## 戻り値はノード
 `GetFirst, GetAt` などのメソッドの戻り値を `Node<T>` オブジェクトとする。  
-合致するノードが存在しない場合、`null` を返す。  
-`NodeHelper` クラスにより拡張メソッドを提供する。
+合致するノードが存在しない場合、`null` を返す。
+
+`GetItemOrDefault, TryGetItem` などをサポートするため、`NodeHelper` クラスにより拡張メソッドを提供する。
 
 ## RemoveNode
 次の実装方法がある：
@@ -15,4 +16,4 @@
 後者を採用。
 
 ## WBTreeBase.AddOrGetNode
-IsDistinct かつ指定されたアイテムが既に存在する場合、ノードを追加しない。
+`IsDistinct` かつ指定されたアイテムが既に存在する場合、ノードを追加しない。

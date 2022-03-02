@@ -1,5 +1,7 @@
 ## 戻り値はノード
-GetFirst, GetAt などのメソッドの戻り値を `Node<T>` とする。
+`GetFirst, GetAt` などのメソッドの戻り値を `Node<T>` オブジェクトとする。  
+合致するノードが存在しない場合、`null` を返す。  
+`NodeHelper` クラスにより拡張メソッドを提供する。
 
 ## RemoveNode
 次の実装方法がある：

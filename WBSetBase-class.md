@@ -1,4 +1,4 @@
-Extends [WBTreeBase class](WBTreeBase-class).
+Extends the [WBTreeBase class](WBTreeBase-class).
 
 ## WBSet class
 

@@ -16,13 +16,16 @@ Extends the [WBTreeBase class](WBTreeBase-class).
 ## WBMultiMap class
 
 ```
-- GetFirst(T item)
-- GetLast(T item)
-- Remove(T item)
-- RemoveAll(T item)
+- GetFirst(TKey key)
+- GetLast(TKey key)
+- RemoveFirst(TKey key)
+- RemoveLast(TKey key)
+- RemoveAll(TKey key)
 
-- GetFirstIndex(T item)
-- GetLastIndex(T item)
-- Contains(T item)
-- GetCount(T item)
+- GetFirstIndex(TKey key)
+- GetLastIndex(TKey key)
+- ContainsKey(TKey key)
+- GetCount(TKey key)
+
+- this[TKey key]
 ```

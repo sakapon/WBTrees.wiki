@@ -1,3 +1,5 @@
+Extends [WBTreeBase class](WBTreeBase-class).
+
 ## WBSet class
 
 ```

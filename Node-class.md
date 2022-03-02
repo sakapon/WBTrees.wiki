@@ -26,3 +26,15 @@ Binary Search:
 - GetFirstIndex(Func<T, bool> predicate)
 - GetLastIndex(Func<T, bool> predicate)
 ```
+
+## NodeHelper class
+
+```
+- Exists<T>(this Node<T> node)
+
+- GetItemOrDefault<T>(this Node<T> node, T defaultItem)
+- TryGetItem<T>(this Node<T> node, out T item)
+
+- GetValueOrDefault<TKey, TValue>(this Node<KeyValuePair<TKey, TValue>> node, TValue defaultValue)
+- TryGetValue<TKey, TValue>(this Node<KeyValuePair<TKey, TValue>> node, out TValue value)
+```

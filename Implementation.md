@@ -1,8 +1,13 @@
-## 戻り値はノード
-`GetFirst, GetAt` などのメソッドの戻り値を `Node<T>` オブジェクトとする。  
-合致するノードが存在しない場合、`null` を返す。
+## `GetFirst, GetAt` などの戻り値
+次の実装方法がある：
+- `T` 型
+  - 合致するノードが存在しない場合の処理が複雑
+  - `GetItemOrDefault, TryGetItem` などを個別に実装
+- `Node<T>` 型
+  - 合致するノードが存在しない場合、`null` を返す
+  - `GetItemOrDefault, TryGetItem` などをサポートするため、`NodeHelper` クラスにより拡張メソッドを提供する
 
-`GetItemOrDefault, TryGetItem` などをサポートするため、`NodeHelper` クラスにより拡張メソッドを提供する。
+後者を採用。
 
 ## RemoveNode メソッド
 次の実装方法がある：

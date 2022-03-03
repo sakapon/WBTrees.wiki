@@ -19,7 +19,7 @@ Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<T>` and `WBMultiMap<T>` classes
 
 | Operation | `SortedSet<T>` | `WBSet<T>` |
 |:--|:-:|:-:|
-| Get by Item, Contains | `O(log n)` | `O(log n)` |
+| Get by Item | `O(log n)` | `O(log n)` |
 | Remove by Item | `O(log n)` | `O(log n)` |
 | Add | `O(log n)` | `O(log n)` |
 | Get by Index | `O(n)` | `O(log n)` |

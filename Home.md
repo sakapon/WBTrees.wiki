@@ -1,4 +1,5 @@
-Welcome to the WBTrees wiki!
+# WBTrees
+Provides a basic implementation of weight-balanced binary trees.
 
 ## List of all `O(log n)`
 Provides the `WBList<T>` class.

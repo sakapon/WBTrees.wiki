@@ -10,6 +10,8 @@ The WBTrees contains classes as follows:
   - `WBMap<T>`
   - `WBMultiMap<T>`
 
+These trees are constructed from `Node<T>` objects.
+
 ## A List with All `O(log n)` Operations
 Provides the `WBList<T>` class.
 

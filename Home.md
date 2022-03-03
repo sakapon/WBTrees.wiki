@@ -1,7 +1,7 @@
 # WBTrees
 Provides a basic implementation of weight-balanced binary trees.
 
-## List of all `O(log n)`
+## A List of All `O(log n)` Operations
 Provides the `WBList<T>` class.
 
 | Operation | `List<T>` | `WBList<T>` |
@@ -13,3 +13,6 @@ Provides the `WBList<T>` class.
 | Add | `O(1)` | `O(log n)` |
 | Remove by Index | `O(n)` | `O(log n)` |
 | Get All | `O(n)` | `O(n)` |
+
+## Self-balancing Binary Search Trees with Direct Access
+Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<T>` and `WBMultiMap<T>` classes.

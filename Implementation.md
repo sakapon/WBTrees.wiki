@@ -32,3 +32,6 @@
 ## WBTreeBase.AddOrGetNode メソッド
 `IsDistinct` が `true` かつ指定されたアイテムが既に存在する場合、ノードを追加しない。  
 `IsDistinct` が `false` かつ指定されたアイテムが既に存在する場合、同じ順位のアイテムの末尾に追加する (安定ソート)。
+
+## Node クラス
+`Node<T>` は、`WBList<T>` と `WBTreeBase<T>` で共通とする。

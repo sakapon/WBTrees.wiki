@@ -11,7 +11,7 @@ The WBTrees contains classes as follows:
   - `WBMultiMap<T>`
 
 These trees are constructed from `Node<T>` objects.
-The `Node<T>` class contains the `Count` property that contributes both self-balancing and direct access by index (order).
+The `Node<T>` class contains the `Count` property that contributes to both self-balancing and direct access by index (order).
 
 ## A List by a Weight-balanced Binary Tree
 Provides the `WBList<T>` class as a list with all `O(log n)` operations.

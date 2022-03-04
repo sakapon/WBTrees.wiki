@@ -1,9 +1,9 @@
 - self-balancing binary search tree: 平衡二分探索木
-  - インデックスによる効率的なアクセスは不問
+  - インデックスによる効率的なアクセスの可否は不問
   - 二分探索が可能
 - weight-balanced binary tree: 重み平衡二分木
   - インデックスによる効率的なアクセスが可能
-  - 二分探索は不問
+  - 二分探索の可否は不問
 - weight-balanced binary search tree: 重み平衡二分探索木
   - インデックスによる効率的なアクセスが可能
   - 二分探索が可能

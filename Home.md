@@ -11,6 +11,7 @@ The WBTrees contains classes as follows:
   - `WBMultiMap<T>`
 
 These trees are constructed from `Node<T>` objects.
+The `Node<T>` class contains the `Count` property, which contributes both self-balancing and direct access by index (order).
 
 ## A List with All `O(log n)` Operations
 Provides the `WBList<T>` class.

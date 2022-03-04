@@ -15,6 +15,7 @@ These trees are constructed from `Node<T>` objects.
 ## A List with All `O(log n)` Operations
 Provides the `WBList<T>` class.
 
+The following table compares time complexities of [`List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) and `WBList<T>`:
 | Operation | `List<T>` | `WBList<T>` |
 |:--|:-:|:-:|
 | Get by Index | `O(1)` | `O(log n)` |
@@ -28,6 +29,7 @@ Provides the `WBList<T>` class.
 ## Self-balancing Binary Search Trees with Direct Access
 Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<T>` and `WBMultiMap<T>` classes.
 
+The following table compares time complexities of [`SortedSet<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.sortedset-1) and `WBSet<T>`:
 | Operation | `SortedSet<T>` | `WBSet<T>` |
 |:--|:-:|:-:|
 | Get by Item | `O(log n)` | `O(log n)` |

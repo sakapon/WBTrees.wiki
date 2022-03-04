@@ -13,7 +13,8 @@ The WBTrees contains classes as follows:
 These trees are constructed from `Node<T>` objects.
 The `Node<T>` class contains the `Count` property that contributes to both self-balancing and direct access by index (order).
 
-## A List by a Weight-balanced Binary Tree
+## Features
+### A List by a Weight-balanced Binary Tree
 Provides the `WBList<T>` class as a list with all `O(log n)` operations.
 
 The following table compares time complexities of [`List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) and `WBList<T>`:
@@ -27,7 +28,7 @@ The following table compares time complexities of [`List<T>`](https://docs.micro
 | Add | `O(1)` | `O(log n)` |
 | Get All | `O(n)` | `O(n)` |
 
-## Weight-balanced Binary Search Trees
+### Weight-balanced Binary Search Trees
 Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<T>` and `WBMultiMap<T>` classes, which can be accessed by index in `O(log n)` time.
 
 The following table compares time complexities of [`SortedSet<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.sortedset-1) and `WBSet<T>`:

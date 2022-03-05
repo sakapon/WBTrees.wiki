@@ -18,6 +18,7 @@ Binary Search:
 
 By Index:
 - GetItems(int startIndex, int endIndex)
+- GetItemsDescending(int startIndex, int endIndex)
 - RemoveItems(int startIndex, int endIndex)
 ```
 

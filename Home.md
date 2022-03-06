@@ -15,7 +15,8 @@ The `Node<T>` class contains the `Count` property that contributes to both self-
 
 ## Features
 ### A List by a Weight-balanced Binary Tree
-Provides the `WBList<T>` class as a list with all `O(log n)` operations.
+Provides the `WBList<T>` class as a list with all `O(log n)` operations.  
+You can also use a `WBList<T>` as a double-ended queue (deque).
 
 The following table compares time complexities of [`List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) and `WBList<T>`:
 | Operation | `List<T>` | `WBList<T>` |
@@ -29,7 +30,8 @@ The following table compares time complexities of [`List<T>`](https://docs.micro
 | Get All | `O(n)` | `O(n)` |
 
 ### Weight-balanced Binary Search Trees
-Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<T>` and `WBMultiMap<T>` classes, which can be accessed by index in `O(log n)` time.
+Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<T>` and `WBMultiMap<T>` classes, which can be accessed by index in `O(log n)` time.  
+You can also use a `WBMultiSet<T>` or a `WBMultiMap<T>` as a priority queue with stable sorting.
 
 The following table compares time complexities of [`SortedSet<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.sortedset-1) and `WBSet<T>`:
 | Operation | `SortedSet<T>` | `WBSet<T>` |

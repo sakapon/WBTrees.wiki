@@ -12,7 +12,7 @@ Extends the [WBTreeBase class](WBTreeBase-class).
 - this[TKey key]
 ```
 
-Not Implemented
+### Not Implemented
 
 ```
 - SetItems(IEnumerable<KeyValuePair<TKey, TValue>> items)

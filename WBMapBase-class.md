@@ -10,6 +10,11 @@ Extends the [WBTreeBase class](WBTreeBase-class).
 - ContainsKey(TKey key)
 
 - this[TKey key]
+```
+
+Not Implemented
+
+```
 - SetItems(IEnumerable<KeyValuePair<TKey, TValue>> items)
 ```
 

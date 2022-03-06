@@ -44,3 +44,9 @@ Plural:
 - PrependItems(IEnumerable<T> items)
 - AddItems(IEnumerable<T> items)
 ```
+
+### Not Implemented
+
+```
+- SetItems(IEnumerable<KeyValuePair<int, T>> items)
+```

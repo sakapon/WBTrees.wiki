@@ -11,7 +11,6 @@ The WBTrees contains classes as follows:
   - `WBMultiMap<TKey, TValue>`
 
 These trees are constructed from `Node<T>` objects.
-The `Node<T>` class contains the `Count` property that contributes to both self-balancing and direct access by index (order).
 
 ## Features
 ### A List by a Weight-balanced Binary Tree
@@ -43,3 +42,7 @@ The following table compares time complexities of [`SortedSet<T>`](https://docs.
 | Remove by Index | `O(n)` | `O(log n)` |
 | Get Index by Item | `O(n)` | `O(log n)` |
 | Get All | `O(n)` | `O(n)` |
+
+## Algorithm
+Both `WBList<T>` and `WBTreeBase<T>` are weight-balanced binary trees.
+The `Node<T>` class contains the `Count` property that contributes to both self-balancing and direct access by index (order).

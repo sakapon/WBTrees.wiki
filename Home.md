@@ -10,7 +10,7 @@ The WBTrees contains classes as follows:
   - `WBMap<TKey, TValue>`
   - `WBMultiMap<TKey, TValue>`
 
-These trees are constructed from `Node<T>` objects.
+All these trees are constructed from `Node<T>` objects.
 
 ## Features
 ### A List by a Weight-balanced Binary Tree

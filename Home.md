@@ -13,7 +13,7 @@ The WBTrees contains classes as follows:
 All these trees are constructed from `Node<T>` objects.
 
 ## Features
-### A List by a Weight-balanced Binary Tree
+### A List by a Weight-Balanced Binary Tree
 Provides the `WBList<T>` class as a list with all `O(log n)` operations.  
 You can also use a `WBList<T>` as a double-ended queue (deque).
 
@@ -28,7 +28,7 @@ The following table compares time complexities of [`List<T>`](https://docs.micro
 | Add | `O(1)` | `O(log n)` |
 | Get All | `O(n)` | `O(n)` |
 
-### Weight-balanced Binary Search Trees
+### Weight-Balanced Binary Search Trees
 Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>` classes, which can be accessed by index in `O(log n)` time. All these classes are derived from the `WBTreeBase<T>` class.  
 You can also use a `WBMultiSet<T>` or a `WBMultiMap<TKey, TValue>` as a priority queue with stable sorting.
 

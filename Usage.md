@@ -6,7 +6,7 @@ using System.Linq;
 using WBTrees;
 ```
 
-### `WBList<T>` class
+### `WBList<T>`
 The members of the `WBList<T>` class are similar to that of the `List<T>` class.
 
 ```csharp
@@ -21,3 +21,7 @@ list.RemoveAt(5);
 var value = list[7];
 list[9] = 456;
 ```
+
+### `WBSet<T>` and `WBMultiSet<T>`
+
+### `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>`

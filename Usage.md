@@ -1,3 +1,11 @@
+Firstly, add `using` directive for `WBTrees` namespace.
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using WBTrees;
+```
+
 ### `WBList<T>` class
 The members of the `WBList<T>` class are similar to that of the `List<T>` class.
 

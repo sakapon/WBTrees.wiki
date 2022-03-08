@@ -1,7 +1,7 @@
 ## Target Frameworks
 - .NET 5
-- .NET Standard 2.1
-  - [.NET Core 3.0, etc.](https://docs.microsoft.com/dotnet/standard/net-standard)
+- .NET Standard 2.0
+  - [.NET Core 2.0, .NET Framework 4.6.1, etc.](https://docs.microsoft.com/dotnet/standard/net-standard)
 
 ## Setup
 The WBTrees library is published to [NuGet Gallery](https://www.nuget.org/packages/WBTrees/).

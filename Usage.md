@@ -7,6 +7,8 @@ Install-Package WBTrees
 
 [NuGet Gallery | WBTrees](https://www.nuget.org/packages/WBTrees/)
 
+You can also [download a single source file here](https://github.com/sakapon/WBTrees/tree/main/downloads), for competitive programming, etc.
+
 ## Target Frameworks
 - .NET 5
 - .NET Standard 2.1

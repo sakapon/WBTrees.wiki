@@ -45,4 +45,4 @@
 `IsDistinct` が `false` かつ指定されたアイテムが既に存在する場合、同じ順位のアイテムの末尾に追加する (安定ソート)。
 
 ## ComparerHelper クラス
-`ComparerHelper<T>` クラスに型引数 `T` を指定することで、Create メソッドを呼び出すときに型引数 `<T, Tkey>` の指定を省略できます。
+`ComparerHelper<T>` クラスに型引数 `T` を指定することで、Create メソッドを呼び出すときに型引数 `<T, Tkey>` の指定を省略できる。

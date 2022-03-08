@@ -1,7 +1,7 @@
 # WBTrees
 Provides a basic implementation of weight-balanced binary trees.
 
-The WBTrees contains classes as follows:
+The WBTrees library contains classes as follows:
 - A list by a weight-balanced binary tree, with all `O(log n)` operations
   - `WBList<T>`
 - Weight-balanced binary search trees, which can be accessed by index in `O(log n)` time
@@ -11,6 +11,8 @@ The WBTrees contains classes as follows:
   - `WBMultiMap<TKey, TValue>`
 
 All these trees are constructed from `Node<T>` objects.
+
+This library is implemented in C#.
 
 ## Features
 ### A List by a Weight-Balanced Binary Tree

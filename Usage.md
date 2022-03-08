@@ -23,5 +23,10 @@ list[9] = 456;
 ```
 
 ### `WBSet<T>` and `WBMultiSet<T>`
+T.B.D.
+
+#### Binary Search
+A `Node<T>` object will be returned from `GetXyz` or `RemoveXyz` methods.
 
 ### `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>`
+T.B.D.

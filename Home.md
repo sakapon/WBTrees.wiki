@@ -12,7 +12,8 @@ The WBTrees library contains classes as follows:
 
 All these trees are constructed from `Node<T>` objects.
 
-This library is implemented in C#.
+This library is implemented in C#.  
+See [Wiki](https://github.com/sakapon/WBTrees/wiki) for more information.
 
 ## Features
 ### A List by a Weight-Balanced Binary Tree

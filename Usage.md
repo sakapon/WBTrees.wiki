@@ -36,10 +36,21 @@ var l1 = set.GetLast(x => x <= 2).Item; // 2
 var l2 = set.GetLast(x => x < 2).Item; // 1
 
 var f3 = set.GetFirst(x => x > 9); // null
+var l3 = set.GetLast(x => x < 1); // null
 ```
 
 A `Node<T>` object will be returned from `Get***` or `Remove***` methods.
 `null` denotes that the search result is not found.
+
+```csharp
+var set = new WBSet<int> { 1, 4, 5, 9, 2 }; // 1, 2, 4, 5, 9
+
+var fi1 = set.GetFirstIndex(x => x > 2); // 2
+var li1 = set.GetLastIndex(x => x < 2); // 0
+
+var fi2 = set.GetFirstIndex(x => x > 9); // 5
+var li2 = set.GetLastIndex(x => x < 1); // -1
+```
 
 T.B.D.
 

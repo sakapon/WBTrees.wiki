@@ -28,7 +28,7 @@ list[9] = 456;
 Call the `GetFirst` or `GetLast` method with a condition.
 
 ```csharp
-var set = new WBSet<int> { 1, 4, 5, 9, 2 }; // 1, 2, 4, 5, 9
+var set = new WBSet<int> { 4, 1, 5, 9, 2 }; // 1, 2, 4, 5, 9
 
 var f1 = set.GetFirst(x => x >= 2).Item; // 2
 var f2 = set.GetFirst(x => x > 2).Item; // 4
@@ -43,7 +43,7 @@ A `Node<T>` object will be returned from `Get***` or `Remove***` methods.
 `null` denotes that the search result is not found.
 
 ```csharp
-var set = new WBSet<int> { 1, 4, 5, 9, 2 }; // 1, 2, 4, 5, 9
+var set = new WBSet<int> { 4, 1, 5, 9, 2 }; // 1, 2, 4, 5, 9
 
 var fi1 = set.GetFirstIndex(x => x > 2); // 2
 var li1 = set.GetLastIndex(x => x < 2); // 0

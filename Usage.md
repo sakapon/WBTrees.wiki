@@ -23,10 +23,25 @@ list[9] = 456;
 ```
 
 ### `WBSet<T>` and `WBMultiSet<T>`
-T.B.D.
 
 #### Binary Search
-A `Node<T>` object will be returned from `GetXyz` or `RemoveXyz` methods.
+Call the `GetFirst` or `GetLast` method with a condition.
+
+```csharp
+var set = new WBSet<int> { 1, 4, 5, 9, 2 }; // 1, 2, 4, 5, 9
+
+var f1 = set.GetFirst(x => x >= 2).Item; // 2
+var f2 = set.GetFirst(x => x > 2).Item; // 4
+var l1 = set.GetLast(x => x <= 2).Item; // 2
+var l2 = set.GetLast(x => x < 2).Item; // 1
+
+var f3 = set.GetFirst(x => x > 9); // null
+```
+
+A `Node<T>` object will be returned from `Get***` or `Remove***` methods.
+`null` denotes that the search result is not found.
+
+T.B.D.
 
 ### `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>`
 T.B.D.

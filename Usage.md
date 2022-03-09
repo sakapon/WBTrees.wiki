@@ -48,7 +48,7 @@ var set = new WBSet<int> { 4, 1, 5, 9, 2 }; // 1, 2, 4, 5, 9
 var fi1 = set.GetFirstIndex(x => x > 2); // 2
 var li1 = set.GetLastIndex(x => x < 2); // 0
 
-var fi2 = set.GetFirstIndex(x => x > 9); // 5 (= set.Count)
+var fi2 = set.GetFirstIndex(x => x > 9); // 5 (set.Count)
 var li2 = set.GetLastIndex(x => x < 1); // -1
 ```
 

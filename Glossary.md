@@ -7,3 +7,4 @@
 - weight-balanced binary search tree: 重み平衡二分探索木
   - インデックスによる効率的なアクセスが可能
   - 二分探索が可能
+  - [Wikipedia の Weight-balanced tree](https://en.wikipedia.org/wiki/Weight-balanced_tree) に相当する

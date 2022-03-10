@@ -40,7 +40,7 @@ var l3 = set.GetLast(x => x < 1); // null
 ```
 
 A `Node<T>` object will be returned from `Get***` or `Remove***` methods.
-`null` denotes that the search result is not found.
+`null` denotes that no items satisfy the specified condition.
 
 ```csharp
 var set = new WBSet<int> { 4, 1, 5, 9, 2 }; // 1, 2, 4, 5, 9

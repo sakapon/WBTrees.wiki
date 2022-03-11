@@ -67,6 +67,7 @@ var count = set.GetCount(x => x >= 3, x => x < 6); // 4
 
 // Returns the removed count.
 var removed = set.RemoveItems(x => x >= 3, x => x < 6); // 4
+var all = set.ToArray(); // 1, 1, 2, 6, 9
 ```
 
 #### Direct Access (Get Item)

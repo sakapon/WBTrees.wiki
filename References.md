@@ -1,1 +1,4 @@
-tbd
+- [Introduction to Algorithms, third edition](https://www.amazon.co.jp/dp/B08FH8N996)
+  - [アルゴリズムイントロダクション 第3版 総合版](https://www.amazon.co.jp/dp/B078WPYHGN) in Japanese
+- [情報工学 アルゴリズム (東京大学工学教程)](https://www.amazon.co.jp/dp/4621301136)
+- [Weight-balanced tree - Wikipedia](https://en.wikipedia.org/wiki/Weight-balanced_tree)

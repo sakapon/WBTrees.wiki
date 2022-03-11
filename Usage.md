@@ -18,8 +18,11 @@ list.Add(-234);
 list.Insert(3, 345);
 list.RemoveAt(5);
 
-var value = list[7];
+var item = list[7];
 list[9] = 456;
+
+// In a range [left, right). Note that it is a half-open interval.
+var items = list.GetItems(20, 30);
 ```
 
 ### `WBSet<T>` and `WBMultiSet<T>`

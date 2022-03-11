@@ -27,7 +27,7 @@ var items = list.GetItems(20, 30).ToArray();
 
 ### `WBSet<T>` and `WBMultiSet<T>`
 
-#### Binary Search (Get Item)
+#### Binary Search (Get/Remove Item)
 Call the `GetFirst` or `GetLast` method with a condition.
 
 ```csharp
@@ -57,7 +57,7 @@ var fi2 = set.GetFirstIndex(x => x > 9); // 5 (set.Count)
 var li2 = set.GetLastIndex(x => x < 1);  // -1
 ```
 
-#### Binary Search (Get Items)
+#### Binary Search (Get/Remove Items)
 
 ```csharp
 var set = new WBMultiSet<int> { 3, 1, 4, 1, 5, 9, 2, 6, 5 }; // 1, 1, 2, 3, 4, 5, 5, 6, 9

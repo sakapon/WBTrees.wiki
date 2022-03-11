@@ -3,6 +3,7 @@ About
 - [Setup](Setup)
 - [Usage](Usage)
 - [Glossary](Glossary)
+- [References](References)
 
 Classes
 - [Node class](Node-class)

@@ -27,33 +27,49 @@ var items = list.GetItems(20, 30);
 
 ### `WBSet<T>` and `WBMultiSet<T>`
 
-#### Binary Search
+#### Binary Search (Get Item)
 Call the `GetFirst` or `GetLast` method with a condition.
 
 ```csharp
 var set = new WBSet<int> { 4, 1, 5, 9, 2 }; // 1, 2, 4, 5, 9
 
 var f1 = set.GetFirst(x => x >= 2).Item; // 2
-var f2 = set.GetFirst(x => x > 2).Item; // 4
-var l1 = set.GetLast(x => x <= 2).Item; // 2
-var l2 = set.GetLast(x => x < 2).Item; // 1
+var f2 = set.GetFirst(x => x > 2).Item;  // 4
+var l1 = set.GetLast(x => x <= 2).Item;  // 2
+var l2 = set.GetLast(x => x < 2).Item;   // 1
 
 var f3 = set.GetFirst(x => x > 9); // null
-var l3 = set.GetLast(x => x < 1); // null
+var l3 = set.GetLast(x => x < 1);  // null
 ```
 
 A `Node<T>` object will be returned from `Get***` or `Remove***` methods.
 `null` denotes that no items satisfy the specified condition.
 
+#### Binary Search (Get Index)
+
 ```csharp
 var set = new WBSet<int> { 4, 1, 5, 9, 2 }; // 1, 2, 4, 5, 9
 
 var fi1 = set.GetFirstIndex(x => x > 2); // 2
-var li1 = set.GetLastIndex(x => x < 2); // 0
+var li1 = set.GetLastIndex(x => x < 2);  // 0
 
 var fi2 = set.GetFirstIndex(x => x > 9); // 5 (set.Count)
-var li2 = set.GetLastIndex(x => x < 1); // -1
+var li2 = set.GetLastIndex(x => x < 1);  // -1
 ```
+
+#### Binary Search (Get Items)
+
+```csharp
+var set = new WBMultiSet<int> { 3, 1, 4, 1, 5, 9, 2, 6, 5 }; // 1, 1, 2, 3, 4, 5, 5, 6, 9
+
+var items = set.GetItems(x => x >= 3, x => x < 6).ToArray(); // 3, 4, 5, 5
+var count = set.GetCount(x => x >= 3, x => x < 6); // 4
+
+// Returns the removed count.
+var removed = set.RemoveItems(x => x >= 3, x => x < 6); // 4
+```
+
+#### Direct Access (Get Item)
 
 T.B.D.
 

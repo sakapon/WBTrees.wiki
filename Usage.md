@@ -22,7 +22,7 @@ var item = list[7];
 list[9] = 456;
 
 // In a range [left, right). Note that it is a half-open interval.
-var items = list.GetItems(20, 30);
+var items = list.GetItems(20, 30).ToArray();
 ```
 
 ### `WBSet<T>` and `WBMultiSet<T>`
@@ -71,9 +71,17 @@ var removed = set.RemoveItems(x => x >= 3, x => x < 6); // 4
 var all = set.ToArray(); // 1, 1, 2, 6, 9
 ```
 
-#### Direct Access (Get Item)
+#### Direct Access by Index
 
-T.B.D.
+```csharp
+var set = new WBMultiSet<int> { 3, 1, 4, 1, 5, 9, 2, 6, 5 }; // 1, 1, 2, 3, 4, 5, 5, 6, 9
+
+var item = set.GetAt(6).Item; // 5
+var node = set.GetAt(-2); // null
+
+// In a range [left, right). Note that it is a half-open interval.
+var items = set.GetItems(1, 4).ToArray(); // 1, 2, 3
+```
 
 ### `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>`
 T.B.D.

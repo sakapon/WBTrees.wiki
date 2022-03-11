@@ -64,6 +64,7 @@ var set = new WBMultiSet<int> { 3, 1, 4, 1, 5, 9, 2, 6, 5 }; // 1, 1, 2, 3, 4, 5
 
 var items = set.GetItems(x => x >= 3, x => x < 6).ToArray(); // 3, 4, 5, 5
 var count = set.GetCount(x => x >= 3, x => x < 6); // 4
+var count5 = set.GetCount(5); // 2
 
 // Returns the removed count.
 var removed = set.RemoveItems(x => x >= 3, x => x < 6); // 4

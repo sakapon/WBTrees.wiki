@@ -7,7 +7,7 @@ using WBTrees;
 ```
 
 ### `WBList<T>`
-The members of the `WBList<T>` class are similar to that of the [`System.Collections.Generic.List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) class.
+The basic operations of the `WBList<T>` class are similar to that of the [`System.Collections.Generic.List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) class.
 
 ```csharp
 var list = new WBList<int>();
@@ -28,6 +28,18 @@ var items = list.GetItems(20, 30).ToArray();
 ```
 
 ### `WBSet<T>` and `WBMultiSet<T>`
+The basic operations of the `WBSet<T>` class are similar to that of the [`System.Collections.Generic.SortedSet<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.sortedset-1) class.
+
+```csharp
+var set = new WBSet<int>();
+
+// Clears and constructs tree with data.
+set.Initialize(Enumerable.Range(0, 100));
+
+set.Add(123);
+if (set.Contains(123)) { }
+set.Remove(123);
+```
 
 #### Binary Search (Get/Remove Item)
 Call the `GetFirst` or `GetLast` method with a condition.

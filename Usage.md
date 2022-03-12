@@ -7,7 +7,7 @@ using WBTrees;
 ```
 
 ### `WBList<T>`
-The members of the `WBList<T>` class are similar to that of the `List<T>` class.
+The members of the `WBList<T>` class are similar to that of the [`System.Collections.Generic.List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) class.
 
 ```csharp
 var list = new WBList<int>();

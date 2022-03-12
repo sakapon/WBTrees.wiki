@@ -98,4 +98,19 @@ var items = set.GetItems(1, 4).ToArray(); // 1, 2, 3
 ```
 
 ### `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>`
+The basic operations of the `WBMap<T>` class are similar to that of the [`System.Collections.Generic.SortedDictionary<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.sorteddictionary-2) class.
+
+```csharp
+var map = new WBMap<int, int>();
+
+// Updates value or adds a key-value pair.
+map[123] = 456;
+var value = map[123];
+
+// Adds a key-value pair if the specified key is not found.
+map.Add(123, 789); // false
+if (map.ContainsKey(123)) { }
+map.Remove(123);
+```
+
 T.B.D.

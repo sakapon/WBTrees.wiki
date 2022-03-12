@@ -12,7 +12,7 @@ The basic operations of the `WBList<T>` class are similar to that of the [`Syste
 ```csharp
 var list = new WBList<int>();
 
-// Clears and constructs tree with data.
+// Clears and constructs a tree with data.
 list.Initialize(Enumerable.Range(0, 100));
 
 list.Prepend(123);
@@ -33,7 +33,7 @@ The basic operations of the `WBSet<T>` class are similar to that of the [`System
 ```csharp
 var set = new WBSet<int>();
 
-// Clears and constructs tree with data.
+// Clears and constructs a tree with data.
 set.Initialize(Enumerable.Range(0, 100));
 
 set.Add(123);

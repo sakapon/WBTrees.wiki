@@ -11,6 +11,7 @@ The members of the `WBList<T>` class are similar to that of the `List<T>` class.
 
 ```csharp
 var list = new WBList<int>();
+// Call the Initialize method to clear and construct tree with data.
 list.Initialize(Enumerable.Range(0, 100));
 
 list.Prepend(123);

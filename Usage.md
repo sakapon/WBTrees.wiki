@@ -129,3 +129,22 @@ var map = new WBMultiMap<int, int>
 
 var values = map[5].ToArray(); // 9, 3
 ```
+
+Provides extension methods for `Node<T>` or `Node<KeyValuePair<TKey, TValue>>`.
+
+```csharp
+var map = new WBMap<int, int>
+{
+	{ 3, 1 },
+	{ 4, 1 },
+	{ 5, 9 },
+	{ 2, 6 },
+};
+
+var value6 = map.Get(6).GetValueOrDefault(123); // 123
+
+// priority queue
+while (map.RemoveFirst().TryGetValue(out var value))
+{
+}
+```

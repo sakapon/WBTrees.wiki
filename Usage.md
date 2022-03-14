@@ -81,17 +81,18 @@ var count = set.GetCount(x => x >= 3, x => x < 6); // 4
 var count5 = set.GetCount(5); // 2
 
 // Returns the removed count.
-var removed = set.RemoveItems(x => x >= 3, x => x < 6); // 4
+var removedCount = set.RemoveItems(x => x >= 3, x => x < 6); // 4
 var all = set.ToArray(); // 1, 1, 2, 6, 9
 ```
 
-#### Direct Access by Index
+#### Operations by Index
 
 ```csharp
 var set = new WBMultiSet<int> { 3, 1, 4, 1, 5, 9, 2, 6, 5 }; // 1, 1, 2, 3, 4, 5, 5, 6, 9
 
 var item = set.GetAt(6).Item; // 5
 var node = set.GetAt(-2); // null
+var removedItem = set.RemoveAt(8).Item; // 9
 
 // In a range [left, right). Note that it is a half-open interval.
 var items = set.GetItems(1, 4).ToArray(); // 1, 2, 3

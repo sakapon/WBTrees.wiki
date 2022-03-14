@@ -114,7 +114,8 @@ if (map.ContainsKey(123)) { }
 map.Remove(123);
 ```
 
-Binary search and operations by index of the `WBMap<T>` and `WBMultiMap<T>` classes are similar to that of the `WBSet<T>` and `WBMultiSet<T>` classes.
+Binary search and index access of the `WBMap<T>` and `WBMultiMap<T>` classes are similar to that of the `WBSet<T>` and `WBMultiSet<T>` classes.
+The `WBMultiMap<T>` class can hold multiple values for one key:
 
 ```csharp
 var map = new WBMultiMap<int, int>

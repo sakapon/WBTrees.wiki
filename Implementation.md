@@ -41,7 +41,14 @@
 - 引数で指定されたアイテムからそのまま木を構築する
 
 ### Set, Map
-T.B.D.
+- `useRawItems` が `true` のとき (ソート済みかつ一意であることが保証されるとき)、
+  - そのまま `CreateSubtree` メソッドを呼び出す (最速)
+- `useRawItems` が `false` のとき (ソート済みかつ一意であることが保証されないとき)、
+  - `ignoreDuplicates` が `true` のとき、
+    - `AddItems` メソッドを呼び出す (低速)
+  - `ignoreDuplicates` が `false` のとき、
+    - 安定ソート、重複チェックをしてから `CreateSubtree` メソッドを呼び出す (高速のため採用)
+    - 重複する値が存在する場合、例外を発生させる
 
 ### MultiSet, MultiMap
 重複についての制約がないため、ソート済みかどうかだけで分岐する。
@@ -49,7 +56,7 @@ T.B.D.
   - そのまま `CreateSubtree` メソッドを呼び出す (最速)
 - `useRawItems` が `false` のとき (ソート済みであることが保証されないとき)、
   - 安定ソートをしてから `CreateSubtree` メソッドを呼び出す (高速のため採用)
-  - または、`AddItems` メソッドを呼び出す
+  - または、`AddItems` メソッドを呼び出す (低速)
 
 ## WBTreeBase.AddOrGetNode メソッド
 `IsDistinct` が `true` かつ指定されたアイテムが既に存在する場合、ノードを追加しない。  

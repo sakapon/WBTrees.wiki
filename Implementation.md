@@ -41,14 +41,19 @@
 - 引数で指定されたアイテムからそのまま木を構築する
 
 ### Set, Map
-- `useRawItems` が `true` のとき (ソート済みかつ一意であることが保証されるとき)、
+- `useRawItems` が `true` のとき (一意かつソート済みであることが保証されるとき)、
   - そのまま `CreateSubtree` メソッドを呼び出す (最速)
-- `useRawItems` が `false` のとき (ソート済みかつ一意であることが保証されないとき)、
+- `useRawItems` が `false` のとき (一意かつソート済みであることが保証されないとき)、
   - `ignoreDuplicates` が `true` のとき、
     - `AddItems` メソッドを呼び出す (低速)
   - `ignoreDuplicates` が `false` のとき、
     - 安定ソート、重複チェックをしてから `CreateSubtree` メソッドを呼び出す (高速のため採用)
     - 重複する値が存在する場合、例外を発生させる
+
+#### 重複の無視
+`ignoreDuplicates` パラメーターの導入を検討していたが、`AddItems` メソッドを呼び出すだけになるため実装せず。
+重複を無視するには、`Initialize` メソッドの代わりに `AddItems` メソッドを呼び出す。
+ただし低速のため、なるべく一意かつソート済みに加工してから `Initialize` メソッドを呼び出すのが望ましい。
 
 ### MultiSet, MultiMap
 重複についての制約がないため、ソート済みかどうかだけで分岐する。

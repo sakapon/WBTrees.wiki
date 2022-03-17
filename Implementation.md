@@ -1,6 +1,9 @@
 ## Node クラス
 `Node<T>` は、`WBList<T>` と `WBTreeBase<T>` で共通とする。
 
+## Set と MultiSet の分離
+分離せずに、コンストラクターで `IsDistinct` を指定する実装方法もあるが、Map と MultiMap に差異があるため断念。
+
 ## GetFirst, GetAt などの戻り値
 次の実装方法がある：
 - `T` 型

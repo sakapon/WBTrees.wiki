@@ -6,7 +6,7 @@
 Provides a basic implementation of weight-balanced binary trees.
 
 The WBTrees library contains classes as follows:
-- A list by a weight-balanced binary tree, with all `O(log n)` time basic operations
+- A list by a weight-balanced binary tree, with all `O(log n)` basic operations
   - `WBList<T>`
 - A set and a map by weight-balanced binary search trees, which can be accessed by index in `O(log n)` time
   - `WBSet<T>`
@@ -23,7 +23,7 @@ You are welcome to port this to other languages.
 ## Features
 
 ### A List by a Weight-Balanced Binary Tree
-Provides the `WBList<T>` class as a list with all `O(log n)` operations.  
+Provides the `WBList<T>` class as a list with all `O(log n)` basic operations.  
 You can also use a `WBList<T>` as a double-ended queue (deque).
 
 The following table compares time complexities of [`List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) and `WBList<T>`:
@@ -37,7 +37,7 @@ The following table compares time complexities of [`List<T>`](https://docs.micro
 | Add | `O(1)` | `O(log n)` |
 | Get All | `O(n)` | `O(n)` |
 
-### Weight-Balanced Binary Search Trees
+### A Set and a Map by Weight-Balanced Binary Search Trees
 Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>` classes, which can be accessed by index in `O(log n)` time. All these classes are derived from the `WBTreeBase<T>` class.  
 You can also use a `WBMultiSet<T>` or a `WBMultiMap<TKey, TValue>` as a priority queue with stable sorting.
 

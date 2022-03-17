@@ -6,9 +6,9 @@
 Provides a basic implementation of weight-balanced binary trees.
 
 The WBTrees library contains classes as follows:
-- A list by a weight-balanced binary tree, with all `O(log n)` operations
+- A list by a weight-balanced binary tree, with all `O(log n)` time basic operations
   - `WBList<T>`
-- Weight-balanced binary search trees, which can be accessed by index in `O(log n)` time
+- A set and a map by weight-balanced binary search trees, which can be accessed by index in `O(log n)` time
   - `WBSet<T>`
   - `WBMultiSet<T>`
   - `WBMap<TKey, TValue>`

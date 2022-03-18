@@ -13,4 +13,5 @@ Classes
   - [WBMapBase class](WBMapBase-class)
 
 Development
+- [Development](Development)
 - [Implementation](Implementation)

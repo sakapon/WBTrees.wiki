@@ -2,7 +2,14 @@
 `Node<T>` は、`WBList<T>` と `WBTreeBase<T>` で共通とする。
 
 ## Set と MultiSet の分離
-分離せずに、コンストラクターで `IsDistinct` を指定する実装方法もあるが、Map と MultiMap に差異があるため断念。
+次の実装方法がある：
+- Set と MultiSet、Map と MultiMap を分離する
+  - `IsDistinct` を抽象プロパティとする
+- Set と MultiSet、Map と MultiMap を分離しない
+  - コンストラクターで `IsDistinct` を指定する
+  - Map と MultiMap を共通化するのが難しい
+
+前者を採用。
 
 ## GetFirst, GetAt などの戻り値
 次の実装方法がある：

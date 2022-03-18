@@ -53,8 +53,8 @@ The following table compares time complexities of [`SortedSet<T>`](https://docs.
 | Get All | `O(n)` | `O(n)` |
 
 ## Algorithm
-Both `WBList<T>` and `WBTreeBase<T>` are weight-balanced binary trees.
-The `Node<T>` class contains the `Count` property that contributes to both self-balancing and direct access by index (order).
+Both `WBList<T>` and `WBTreeBase<T>` are weight-balanced binary trees (not necessarily searchable by items).
+The `Node<T>` class contains the `Count` property that contributes to both self-balancing and fast access by index (order).
 
 ## Others
 - [Setup](wiki/Setup)

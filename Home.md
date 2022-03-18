@@ -24,7 +24,7 @@ You are welcome to port this to other languages.
 
 ### A List by a Weight-Balanced Binary Tree
 Provides the `WBList<T>` class as a list with all `O(log n)` basic operations.  
-You can also use a `WBList<T>` as a double-ended queue (deque).
+You can also use a `WBList<T>` as a (high-grade) double-ended queue (deque).
 
 The following table compares time complexities of [`System.Collections.Generic.List<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.list-1) and `WBList<T>`:
 | Operation | `List<T>` | `WBList<T>` |
@@ -39,7 +39,7 @@ The following table compares time complexities of [`System.Collections.Generic.L
 
 ### A Set and a Map by Weight-Balanced Binary Search Trees
 Provides the `WBSet<T>`, `WBMultiSet<T>`, `WBMap<TKey, TValue>` and `WBMultiMap<TKey, TValue>` classes, which can be accessed by index in `O(log n)` time. All these classes are derived from the `WBTreeBase<T>` class.  
-You can also use a `WBMultiSet<T>` or a `WBMultiMap<TKey, TValue>` as a priority queue with stable sorting.
+You can also use a `WBMultiSet<T>` or a `WBMultiMap<TKey, TValue>` as a priority queue with stable sorting or a double-ended priority queue.
 
 The following table compares time complexities of [`System.Collections.Generic.SortedSet<T>`](https://docs.microsoft.com/dotnet/api/system.collections.generic.sortedset-1) and `WBSet<T>`:
 | Operation | `SortedSet<T>` | `WBSet<T>` |

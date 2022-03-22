@@ -135,13 +135,14 @@ Provides extension methods for `Node<T>` or `Node<KeyValuePair<TKey, TValue>>`.
 ```csharp
 var map = new WBMap<int, int>
 {
-	{ 3, 1 },
-	{ 4, 1 },
-	{ 5, 9 },
-	{ 2, 6 },
+    { 3, 1 },
+    { 4, 1 },
+    { 5, 9 },
+    { 2, 6 },
 };
 
-var value6 = map.Get(6).GetValueOrDefault(123); // 123
+var value5 = map[5]; // 9
+var value6 = map.Get(6).GetValueOrDefault(-1); // -1
 
 // priority queue
 while (map.RemoveFirst().TryGetValue(out var value))

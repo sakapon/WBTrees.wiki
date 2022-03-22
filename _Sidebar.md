@@ -2,6 +2,7 @@ About
 - [Home](Home)
 - [Setup](Setup)
 - [Usage](Usage)
+- [Future Plans](Future-Plans)
 - [Glossary](Glossary)
 - [References](References)
 

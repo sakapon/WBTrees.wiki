@@ -1,3 +1,9 @@
+- weighted binary tree: 重み付き二分木
+  - 各ノードが重みを保持する二分木
+  - 自己平衡機構は不問
+- binary search tree: 二分探索木
+  - 二分探索が可能
+  - 自己平衡機構は不問
 - self-balancing binary search tree: 平衡二分探索木
   - インデックスによる効率的なアクセスの可否は不問
   - 二分探索が可能

@@ -59,3 +59,6 @@ The `Node<T>` class contains the `Count` property that contributes to both self-
 ## Others
 - [Setup](wiki/Setup)
 - [Usage](wiki/Usage)
+- [Future Plans](wiki/Future-Plans)
+- [Glossary](wiki/Glossary)
+- [References](wiki/References)

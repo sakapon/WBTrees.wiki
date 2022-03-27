@@ -27,11 +27,11 @@
 ☷ 二分木 (binary tree)
 - PREDECESSOR, SUCCESSOR, MIN, MAX, TREE-WALK (inorder により、ランク順に全列挙)
 - 双方向リスト (doubly-linked list) のような機能
-  - ただし、この定義においては挿入および削除の時間効率は保証されない
+  - ただし、ノードの取得・挿入・削除の時間効率は保証されない
 
 ☶ 平衡二分木 (self-balancing binary tree)
 - 高さがつねに `O(log n)` に保たれる二分木
-- ただし、ノードの取得および挿入の時間効率は保証されない
+- ただし、ノードの取得・挿入の時間効率は保証されない
 
 ☵ 重み付き二分木 (weighted binary tree)
 - 各ノードが重みを保持している二分木

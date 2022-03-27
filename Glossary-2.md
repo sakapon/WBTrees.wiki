@@ -24,7 +24,7 @@
 　⚋ false
 
 ☷ 二分木 (binary tree)
-- PREDECESSOR, SUCCESSOR, MIN, MAX, TREE WALK (inorder により、ランク順に全列挙)
+- PREDECESSOR, SUCCESSOR, MIN, MAX, TREE-WALK (inorder により、ランク順に全列挙)
 - 双方向リスト (doubly-linked list) のような機能
   - ただし、この定義においては挿入および削除の時間効率は保証されない
 
@@ -33,8 +33,11 @@
 - ただし、ノードの取得および挿入の時間効率は保証されない
 
 ☵ 重み付き二分木 (weighted binary tree)
+- 各ノードが重みを保持している二分木
+- GET-BY-RANK, INSERT-BY-RANK, (ノードに対して) GET-RANK が `O(h)` 時間
 
 ☴ 重み付き平衡二分木 (weighted self-balancing binary tree)
+- GET-BY-RANK, INSERT-BY-RANK, (ノードに対して) GET-RANK が `O(log n)` 時間
 
 ☳ 二分探索木 (binary search tree)
 

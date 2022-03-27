@@ -1,3 +1,19 @@
+- 自己平衡機構があるか (self-balancing)
+- 重み付きかどうか (weighted)
+- ソート済み (要素で探索可能) かどうか (searchable)
+
+☷ 二分木 (binary tree)
+
+☶ 平衡二分木
+
+☵ 重み付き二分木
+
+☴ 重み付き平衡二分木
+
+☳ 二分探索木
+
+
+
 - weight: 重み
   - 部分木に含まれるノードの個数
 - weighted binary tree: 重み付き二分木

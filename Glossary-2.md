@@ -29,7 +29,8 @@
 - MIN, MAX, PREDECESSOR, SUCCESSOR が `O(h)` 時間
 - TREE-WALK (inorder により、ランク順に全列挙) が `O(n)` 時間
 - 双方向リスト (doubly-linked list) のような機能
-- ただし、ノードの取得・挿入・削除の時間効率は保証されない
+- 削除：「ノードの取得」と「既に取得されたノードの削除」に分割される
+- ただし、ノードの取得・挿入の時間効率は保証されない
 - 挿入について (平衡処理を除く)
   - 挿入先のランクが定まれば、挿入する方法・木の形状は一意に定まる
 - 削除について (平衡処理を除く)
@@ -37,6 +38,7 @@
 
 ☶ 平衡二分木 (self-balancing binary tree)
 - 高さがつねに `O(log n)` に保たれる二分木
+- MIN, MAX, PREDECESSOR, SUCCESSOR, DELETE が `O(log n)` 時間
 - ただし、ノードの取得・挿入の時間効率は保証されない
 
 ☵ 重み付き二分木 (weighted binary tree)

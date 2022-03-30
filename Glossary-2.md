@@ -1,4 +1,5 @@
 ### 操作
+ItoA に準じる。
 - SEARCH
 - INSERT
 - DELETE(S, x)
@@ -41,16 +42,16 @@
 - TREE-WALK (inorder により、ランク順に全列挙) が `O(n)` 時間
 - 双方向リスト (doubly-linked list) のような機能
 - 値の更新：「ノードの取得」と同等
-- ただし、ノードの取得・挿入の時間効率は保証されない
 - 定理：挿入について (平衡処理を除く)
   - 挿入先のランクが定まれば、挿入する方法・木の形状は一意に定まる
-- 定理：削除について (平衡処理を除く)
+- 定理：DELETE (平衡処理を除く)
   - 削除するノードが与えられれば、教科書の方法により `O(h)` 時間で実行可能
+- ただし、SEARCH, INSERT の時間効率は保証されない
 
 ☶ 平衡二分木 (self-balancing binary tree)
 - 高さがつねに `O(log n)` に保たれる二分木
 - MIN, MAX, SUCCESSOR, PREDECESSOR, DELETE が `O(log n)` 時間
-- ただし、ノードの取得・挿入の時間効率は保証されない
+- ただし、SEARCH, INSERT の時間効率は保証されない
 
 ☵ 重み付き二分木 (weighted binary tree)
 - 各ノードが重みを保持している二分木

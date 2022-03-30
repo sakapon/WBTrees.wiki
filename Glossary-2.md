@@ -56,6 +56,7 @@ ItoA に準じる。
 ☵ 重み付き二分木 (weighted binary tree)
 - 各ノードが重みを保持している二分木
 - GET-BY-RANK, INSERT-BY-RANK, (ノードに対して) GET-RANK が `O(h)` 時間
+- 挿入・削除後に重みを再計算する処理が `O(h)` 時間
 
 ☴ 重み付き平衡二分木 (weighted self-balancing binary tree)
 - GET-BY-RANK, INSERT-BY-RANK, (ノードに対して) GET-RANK が `O(log n)` 時間

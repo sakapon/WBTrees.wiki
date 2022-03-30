@@ -1,3 +1,13 @@
+### 操作
+- SEARCH
+- INSERT
+- DELETE(S, x)
+  - 削除処理は、「ノードの取得」と「既に取得されたノードの削除」に分割される
+- MIN, MAX
+- SUCCESSOR, PREDECESSOR
+- TREE-WALK (主に inorder)
+
+### 二分木
 - 二分木 (binary tree)
   - 各ノードが左の子と右の子 (NULL 可能) を持つ根付き木
   - 特徴は後述する
@@ -27,10 +37,9 @@
 　⚋ false
 
 ☷ 二分木 (binary tree)
-- MIN, MAX, PREDECESSOR, SUCCESSOR が `O(h)` 時間
+- MIN, MAX, SUCCESSOR, PREDECESSOR が `O(h)` 時間
 - TREE-WALK (inorder により、ランク順に全列挙) が `O(n)` 時間
 - 双方向リスト (doubly-linked list) のような機能
-- 削除：「ノードの取得」と「既に取得されたノードの削除」に分割される
 - 値の更新：「ノードの取得」と同等
 - ただし、ノードの取得・挿入の時間効率は保証されない
 - 定理：挿入について (平衡処理を除く)
@@ -40,7 +49,7 @@
 
 ☶ 平衡二分木 (self-balancing binary tree)
 - 高さがつねに `O(log n)` に保たれる二分木
-- MIN, MAX, PREDECESSOR, SUCCESSOR, DELETE が `O(log n)` 時間
+- MIN, MAX, SUCCESSOR, PREDECESSOR, DELETE が `O(log n)` 時間
 - ただし、ノードの取得・挿入の時間効率は保証されない
 
 ☵ 重み付き二分木 (weighted binary tree)

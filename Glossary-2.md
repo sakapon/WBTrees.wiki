@@ -4,7 +4,7 @@ ItoA に準じる。
 - INSERT
 - DELETE(S, x)
   - 削除処理は、「ノードの取得」と「既に取得されたノードの削除」に分割される
-- MIN, MAX
+- MINIMUM, MAXIMUM
 - SUCCESSOR, PREDECESSOR
 - TREE-WALK (主に inorder)
 
@@ -13,6 +13,7 @@ ItoA に準じる。
   - 各ノードが左の子と右の子 (NULL 可能) を持つ根付き木
   - 特徴は後述する
 - (ノードに対して) ランク (rank)
+  - 中間順巡回により訪問する順序 (通常は 0-based)
   - あるノードのランクより、その左のすべての子孫ノードのランクは低い
   - あるノードのランクより、その右のすべての子孫ノードのランクは高い
 - (ノードに対して) 重み (weight)
@@ -38,7 +39,7 @@ ItoA に準じる。
 　⚋ false
 
 ☷ 二分木 (binary tree)
-- MIN, MAX, SUCCESSOR, PREDECESSOR が `O(h)` 時間
+- MINIMUM, MAXIMUM, SUCCESSOR, PREDECESSOR が `O(h)` 時間
 - TREE-WALK (inorder により、ランク順に全列挙) が `O(n)` 時間
 - 双方向リスト (doubly-linked list) のような機能
 - 値の更新：「ノードの取得」と同等
@@ -50,7 +51,7 @@ ItoA に準じる。
 
 ☶ 平衡二分木 (self-balancing binary tree)
 - 高さがつねに `O(log n)` に保たれる二分木
-- MIN, MAX, SUCCESSOR, PREDECESSOR, DELETE が `O(log n)` 時間
+- MINIMUM, MAXIMUM, SUCCESSOR, PREDECESSOR, DELETE が `O(log n)` 時間
 - ただし、SEARCH, INSERT の時間効率は保証されない
 
 ☵ 重み付き二分木 (weighted binary tree)

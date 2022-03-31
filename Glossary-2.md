@@ -76,19 +76,5 @@ ItoA に準じる。
 ☰ 重み付き平衡二分探索木 (weighted self-balancing binary search tree)
 - GET-RANK-BY-KEY が `O(log n)` 時間
 
-- weighted binary tree: 重み付き二分木
-  - 各ノードが重みを保持する二分木
-  - 自己平衡機構は不問
-- binary search tree: 二分探索木
-  - 二分探索が可能
-  - 自己平衡機構は不問
-- self-balancing binary search tree: 平衡二分探索木
-  - インデックスによる効率的なアクセスの可否は不問
-  - 二分探索が可能
-- weight-balanced binary tree: 重み平衡二分木
-  - インデックスによる効率的なアクセスが可能
-  - 二分探索の可否は不問
-- weight-balanced binary search tree: 重み平衡二分探索木
-  - インデックスによる効率的なアクセスが可能
-  - 二分探索が可能
-  - [Wikipedia の Weight-balanced tree](https://en.wikipedia.org/wiki/Weight-balanced_tree) に相当する
+定理の主張の前提として、自己平衡機構が独立していればよい。
+高さ平衡 (height-balanced) である AVL 木、赤黒木 (二色木)、あるいは重み平衡 (weight-balanced) でもよい。

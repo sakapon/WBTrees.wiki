@@ -3,7 +3,7 @@ ItoA に準じる。
 - SEARCH
 - INSERT
 - DELETE(S, x)
-  - 削除処理は、「ノードの取得」と「既に取得されたノードの削除」に分割される
+  - 削除処理は、「ノードの取得」と「既に取得されたノードの削除」に分割されるが、後者
 - MINIMUM, MAXIMUM
 - SUCCESSOR, PREDECESSOR
 - TREE-WALK (主に inorder)
@@ -29,10 +29,11 @@ ItoA に準じる。
 - 重み付き (weighted)
   - 各ノードが重みを保持している
   - 各ノードに対して、重みを `O(1)` で取得できる
+  - インデックスによる二分探索が `O(h)` 時間でできる
 - 要素による二分探索が可能 (searchable)
   - 要素によりランクが定まる
-    - ある順序によりソート済み
-  - `O(h)` 時間が必要
+    - ある全順序によりソート済み
+  - 要素による二分探索が `O(h)` 時間でできる
 
 これらのオプションの有無により、8 通りの二分木が考えられる。そこで、それぞれの状態を八卦で表す。  
 　⚊ true  
@@ -64,12 +65,16 @@ ItoA に準じる。
 - 定理：自己平衡機構が独立しており、その処理が `O(log n)` 時間であれば、「`O(log n)` 時間のリスト」の要件を満たす
 
 ☳ 二分探索木 (binary search tree)
+- ある全順序によりソートされた二分木
+- SEARCH, INSERT が `O(h)` 時間
 
 ☲ 平衡二分探索木 (self-balancing binary search tree)
+- SEARCH, INSERT が `O(log n)` 時間
 
 ☱ 重み付き二分探索木 (weighted binary search tree)
 
 ☰ 重み付き平衡二分探索木 (weighted self-balancing binary search tree)
+- GET-RANK-BY-KEY が `O(log n)` 時間
 
 - weighted binary tree: 重み付き二分木
   - 各ノードが重みを保持する二分木

@@ -1,5 +1,5 @@
 ### 操作
-ItoA に準じる。
+Introduction to Algorithms, third edition に準じる。
 - SEARCH
 - INSERT
 - DELETE(S, x)

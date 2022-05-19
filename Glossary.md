@@ -6,13 +6,14 @@
 
 ## 二分木
 - 二分木 (binary tree)
-  - 各ノードが左の子と右の子 (NIL 可能) へのポインターを持つ根付き木
-- weighted binary tree: 重み付き二分木
-  - 各ノードが重みを保持する二分木
-  - 自己平衡機構は不問
-- binary search tree: 二分探索木
-  - 二分探索が可能
-  - 自己平衡機構は不問
+  - 各ノードが左の子と右の子を持つ根付き木
+- サイズ付き二分木 (sized binary tree)
+  - 各ノードがサイズを保持している二分木
+- 二分探索木 (binary search tree)
+  - ソートされた二分木
+- サイズ付き二分探索木 (sized binary search tree)
+
+## 平衡二分木
 - self-balancing binary search tree: 平衡二分探索木
   - インデックスによる効率的なアクセスの可否は不問
   - 二分探索が可能

@@ -1,12 +1,23 @@
 ### 操作
-Introduction to Algorithms, third edition に準じる。
-- SEARCH
-- INSERT
+多くは Introduction to Algorithms, third edition に準じるが、独自定義もある。
+- MINIMUM(S), MAXIMUM(S)
+- SUCCESSOR(S, x), PREDECESSOR(S, x)
+- INORDER-TREE-WALK(S)
+  - 木の中間順巡回
+  - ランク順に全列挙
+- SEARCH(S, k)
+- INSERT(S, x)
 - DELETE(S, x)
-  - 削除処理は、「ノードの取得」と「既に取得されたノードの削除」に分割されるが、後者
-- MINIMUM, MAXIMUM
-- SUCCESSOR, PREDECESSOR
-- TREE-WALK (主に inorder)
+  - 削除操作は「ノードの取得」と「既に取得されたノードの削除」のステップに分割されるが、ここでは後者
+- SELECT(S, i)
+- RANK(S, x)
+  - ノードからランクを取得する
+- INSERT-BEFORE(S, x, y), INSERT-AFTER(S, x, y)
+  - 指定されたノードの直前または直後のランクとなるように挿入する
+- INSERT-BY-RANK(S, i, x)
+  - 指定されたランクとなるように挿入する
+- RANK-BY-KEY(S, k)
+  - キーからランクを取得する
 
 ### 二分木
 - 二分木 (binary tree)

@@ -4,6 +4,7 @@ About
 - [Usage](Usage)
 - [Future Plans](Future-Plans)
 - [Glossary](Glossary)
+- [Definition](Definition)
 - [References](References)
 
 Classes

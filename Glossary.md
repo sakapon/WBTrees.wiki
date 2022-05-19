@@ -25,10 +25,8 @@
   - 二分探索が効率的
 
 ## 重み平衡二分木
-- weight-balanced binary tree: 重み平衡二分木
-  - インデックスによる効率的なアクセスが可能
-  - 二分探索の可否は不問
-- weight-balanced binary search tree: 重み平衡二分探索木
-  - インデックスによる効率的なアクセスが可能
-  - 二分探索が可能
+- 重み平衡二分木 (weight-balanced binary tree)
+  - サイズ付き平衡二分木の一種
+- 重み平衡二分探索木 (weight-balanced binary search tree)
+  - サイズ付き平衡二分探索木の一種
   - [Wikipedia の Weight-balanced tree](https://en.wikipedia.org/wiki/Weight-balanced_tree) に相当する

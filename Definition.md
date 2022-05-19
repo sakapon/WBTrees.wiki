@@ -61,31 +61,13 @@
   - 削除するノードが与えられれば、教科書の方法により `O(h)` 時間で実行可能
 - ただし、SEARCH, INSERT の時間効率は保証されない
 
-☶ 平衡二分木 (self-balancing binary tree)
-- 高さがつねに `O(log n)` に保たれる二分木
-- MINIMUM, MAXIMUM, SUCCESSOR, PREDECESSOR, DELETE が `O(log n)` 時間
-- ただし、SEARCH, INSERT の時間効率は保証されない
-
 ☵ 重み付き二分木 (weighted binary tree)
 - 各ノードが重みを保持している二分木
 - GET-BY-RANK, INSERT-BY-RANK, (ノードに対して) GET-RANK が `O(h)` 時間
 - 挿入・削除後に重みを再計算する処理が `O(h)` 時間
 
-☴ 重み付き平衡二分木 (weighted self-balancing binary tree)
-- GET-BY-RANK, INSERT-BY-RANK, (ノードに対して) GET-RANK が `O(log n)` 時間
-- 定理：自己平衡機構が独立しており、その処理が `O(log n)` 時間であれば、「`O(log n)` 時間のリスト」の要件を満たす
-
 ☳ 二分探索木 (binary search tree)
 - ある全順序によりソートされた二分木
 - SEARCH, INSERT が `O(h)` 時間
 
-☲ 平衡二分探索木 (self-balancing binary search tree)
-- SEARCH, INSERT が `O(log n)` 時間
-
 ☱ 重み付き二分探索木 (weighted binary search tree)
-
-☰ 重み付き平衡二分探索木 (weighted self-balancing binary search tree)
-- GET-RANK-BY-KEY が `O(log n)` 時間
-
-定理の主張の前提として、自己平衡機構が独立していればよい。
-高さ平衡 (height-balanced) である AVL 木、赤黒木 (二色木)、あるいは重み平衡 (weight-balanced) でもよい。

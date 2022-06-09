@@ -10,6 +10,7 @@
 - DELETE(S, x)
   - 削除操作は「ノードの取得」と「既に取得されたノードの削除」のステップに分割されるが、ここでは後者
 - SELECT(S, i)
+  - ランクからノードを取得する
 - RANK(S, x)
   - ノードからランクを取得する
 - INSERT-BEFORE(S, x, y), INSERT-AFTER(S, x, y)
